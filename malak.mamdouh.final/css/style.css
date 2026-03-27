@@ -1,0 +1,407 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #0d6efd, #6f42c1);
+}
+
+/* Cards */
+.card {
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+header img{
+  border-radius: 10px ;
+  margin: 20px;
+  margin-left: 200px;
+}
+/* Images */
+img {
+  max-width: 100%;
+}
+#text10{
+  font-weight: 900;
+}
+#text10 span{
+color: #0d4581;
+}
+
+/* Footer */
+.footer-section {
+  background: #cfcaca;
+  color:black;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #0d6efd, #6f42c1);
+  border-radius: 0 0 40px 40px;
+}
+
+/* Cards */
+.card {
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* Images */
+img {
+  max-width: 100%;
+}
+
+/* Footer */
+.footer-section {
+  background: #cfcaca;
+  color:black;
+}
+.footer-section {
+     padding: 80px 0;
+     background: #ffffff;
+}
+
+.footer-section .relative {
+     position: relative;
+}
+
+.footer-section a {
+     text-decoration: none;
+     color: #2f2f2f;
+     transition: .3s all ease;
+}
+
+.footer-section a:hover {
+     color: rgba(47, 47, 47, 0.5);
+}
+
+.footer-section .subscription-form {
+     margin-bottom: 40px;
+     position: relative;
+     z-index: 2;
+     margin-top: 100px;
+}
+
+.custom-navbar {
+     background-color: #3b5d50;
+     padding: 20px 0;
+}
+
+.custom-navbar .navbar-brand {
+     font-size: 32px;
+     font-weight: 600;
+}
+
+.custom-navbar .navbar-brand span {
+     opacity: 0.4;
+}
+
+.custom-navbar .custom-navbar-nav li a {
+     color: #ffffff;
+     opacity: 0.5;
+}
+
+.custom-navbar .custom-navbar-nav li a:hover,
+.custom-navbar .custom-navbar-nav li.active a {
+     opacity: 1;
+}
+/* اللون الأساسي للروابط في الـ navbar */
+.navbar .nav-link {
+    color: #007bff; /* هنا اللون الأساسي، ممكن تغيّريه */
+    transition: color 0.3s; /* تأثير سلس عند تغيير اللون */
+}
+
+/* اللون عند المرور بالماوس أو التركيز */
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: #ff6600; /* اللون الجديد لما تحركي عليه */
+    text-decoration: none; /* لإزالة أي underline افتراضي */
+}
+
+/* اللون للصفحة الحالية (active) */
+.navbar .nav-link.active {
+    color: #00080d; /* لون مختلف للرابط الحالي */
+}
+ul li a.active{
+  color: #00080d;
+}
+
+
+
+
+
+.title {
+    background: url(images/offer-background.jpg);
+    color: white;
+    padding-bottom: 80px;
+}
+
+.offers-title {
+    padding: 70px;
+    text-align: center;
+}
+
+.offers-title h2 {
+    color: rgba(217, 174, 94, 0.836);
+    font-size: 40px;
+    text-transform: capitalize;
+}
+
+.offers-title p {
+
+    font-size: 17px;
+    padding-top: 20px;
+}
+
+.offers-body {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.offers-body-item {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    text-align: center;
+}
+
+.offers-body-item img {
+    width: 160px;
+}
+
+.offers-body-item h3 {
+    font-size: 30px;
+}
+
+.offers-body-item p {
+    font-size: 18px;
+    color:black;
+}
+
+.offers-body-item del {
+    color: rgb(246, 237, 237);
+    font-size: 15px;
+    padding: 12px;
+}
+
+.offers-body-item p1 {
+    color: rgb(161, 109, 10);
+    font-size: 20px;
+}
+
+.title2 {
+    text-align: center;
+    padding: 10px;
+    font-size: 35px;
+}
+
+.title2 h2 {
+    color: rgb(44, 43, 43);
+    text-transform: capitalize;
+}
+
+.title2 p {
+    color: rgb(91, 89, 89);
+    padding: 20px;
+    font-size: 21px;
+}
+
+
+
+/* Offers Section start */
+/* height: 80vh; */
+#offers {
+    background-color:gainsboro;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 5rem 0;
+    position: relative;
+    text-align: center;
+}
+
+#offers .offers-items-wrapper {
+    overflow: hidden;
+    width: 100%;
+}
+
+#offers .offers-items {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+#offers .offer-item {
+    min-width: 100%;
+    box-sizing: border-box;
+}
+
+#offers .offers-items img {
+    width: 200px;
+}
+
+#offers h2 {
+    color: #e4b95b;
+}
+
+#offers .title p {
+    color:black;
+    font-weight: 500;
+}
+
+#offers .offers-items h3 {
+    font-size: 25px;
+    color: black;
+    margin: 15px 0;
+}
+
+#offers .offers-items p {
+    color:black;
+    font-size: 14px;
+    padding: 0 20px;
+    font-weight: 300;
+    margin-bottom: 15px;
+}
+
+#offers .offers-items span {
+    font-weight: 600;
+    font-size: 18px;
+    margin-left: 5px;
+}
+
+/* Slider navigation buttons */
+#offers .prev,
+#offers .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color:black;
+    font-size: 24px;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+#offers .prev {
+    left: 10px;
+}
+
+#offers .next {
+    right: 10px;
+}
+
+#offers .prev:hover,
+#offers .next:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* Offers Section end */
+
+
+
+
+/* Gallery Section */
+#gallery {
+background-color:gainsboro;
+  padding: 3rem 0;
+    color:black;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#gallery h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+.img-gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.img-gallery img {
+    width: 300px;
+    height: 200px;
+    border-radius: 10px;
+    margin: 15px;
+    cursor: pointer;
+    opacity: 0.8;
+    transition: transform 0.3s ease;
+}
+
+.img-gallery img:hover {
+    transform: scale(1.1);
+    opacity: 1;
+}
+
+/* Lightbox (Popup) */
+#boxContainer {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    z-index: 999;
+}
+
+#boxItem {
+    width: 70%;
+    height: 70%;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    position: relative;
+}
+
+/* Control Buttons */
+#boxItem i {
+    color:black;
+    cursor: pointer;
+    position: absolute;
+    transition: color 0.3s;
+}
+
+#boxItem i:hover {
+    color: #e4b95b;
+}
+
+#close {
+    top: 15px;
+    right: 20px;
+}
+
+#prev {
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+#next {
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
